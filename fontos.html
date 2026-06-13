@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<link rel="icon" href="logo.png">
+<html data-theme="dark" lang="hu">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="WestMTA - San Andreas Sheriff's Department OOC MDC" name="description"/>
+<title>Fontos dolgok - WestMTA SASD MDC</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&amp;family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+</head>
+<body data-page="important">
+<div aria-hidden="true" class="scene">
+<span class="scene__grid"></span>
+<span class="scene__vignette"></span>
+<span class="scene__glow scene__glow--one"></span>
+<span class="scene__glow scene__glow--two"></span>
+<span class="scene__scan"></span>
+</div>
+<header class="topbar compact-topbar">
+<div class="topbar__left">
+<button aria-controls="sideMenu" aria-expanded="false" aria-label="Oldalsó menü megnyitása" class="menu-toggle" id="menuButton" type="button">
+<span></span>
+<span></span>
+<span></span>
+</button>
+<a aria-label="WestMTA MDC kezdőlap" class="brand" href="index.html">
+<span class="brand__mark">W</span>
+<span>
+<strong>WestMTA · SASD</strong>
+<small>FONTOS DOLGOK</small>
+</span>
+</a>
+</div>
+<div class="topbar__actions">
+<button aria-label="Sötét vagy világos mód váltása" class="theme-toggle" id="themeToggle" type="button">
+<span class="theme-toggle__track">
+<span aria-hidden="true" class="theme-toggle__sky"></span>
+<span aria-hidden="true" class="theme-toggle__icon theme-toggle__icon--sun">
+<svg viewbox="0 0 24 24"><circle cx="12" cy="12" r="3.6"></circle><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.55 1.55M17.85 17.85l1.55 1.55M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.55-1.55M17.85 6.15l1.55-1.55"></path></svg>
+</span>
+<span aria-hidden="true" class="theme-toggle__icon theme-toggle__icon--moon">
+<svg viewbox="0 0 24 24"><path d="M20.15 14.1A7.7 7.7 0 0 1 9.9 3.85 8.45 8.45 0 1 0 20.15 14.1Z"></path></svg>
+</span>
+<span aria-hidden="true" class="theme-toggle__knob"><span></span></span>
+</span>
+</button>
+<button aria-label="Hibajelentés megnyitása" class="bug-fab" id="bugButton" type="button">
+<svg viewbox="0 0 24 24"><path d="M8 2l1.6 2.5M16 2l-1.6 2.5M4 13H2M22 13h-2M5.2 19l1.5-1.5M17.3 17.5 18.8 19"></path><path d="M7 9.5a5 5 0 0 1 10 0v6.5a5 5 0 0 1-10 0z"></path><path d="M7 11h10M12 5v15"></path></svg>
+<span>Hiba</span>
+</button>
+<a class="watermark-btn" href="https://riczu.wasmer.app/#home" rel="noopener noreferrer" target="_blank" title="Saját weboldalam">
+<svg viewbox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"></path></svg>
+<span>riczu.hu</span>
+</a>
+</div>
+</header><div aria-hidden="true" class="drawer-backdrop" id="drawerBackdrop"></div><aside aria-hidden="true" aria-label="WestMTA MDC navigációs menü" class="side-drawer" id="sideMenu">
+<div class="drawer-head">
+<div>
+<p class="eyebrow">VÁLASSZ OLDALT</p>
+<h2 id="drawerTitle">FONTOS OLDALAK</h2>
+</div>
+<button aria-label="Oldalsó menü bezárása" class="drawer-close" id="closeMenuButton" type="button">×</button>
+</div>
+<nav aria-label="Oldalsó menü választó" class="drawer-menu drawer-menu--links">
+<a class="drawer-tab" data-nav-page="home" href="index.html">
+<span class="drawer-tab__icon">
+<svg aria-hidden="true" viewbox="0 0 24 24"><path d="M4 11.5 12 4l8 7.5"></path><path d="M6.5 10.5v9h11v-9"></path><path d="M10 19.5v-5h4v5"></path></svg>
+</span>
+<span><strong>Főoldal</strong><small>Jelentés/Inaktivitás beküldése</small></span>
+</a>
+<a class="drawer-tab" data-nav-page="fleet" href="flotta.html">
+<span class="drawer-tab__icon">
+<svg aria-hidden="true" viewbox="0 0 24 24"><path d="M5 16.5h14M7 16.5l1.4-5.2A2 2 0 0 1 10.35 9.8h3.3a2 2 0 0 1 1.95 1.5l1.4 5.2"></path><path d="M7.5 18.8h.01M16.5 18.8h.01M8.4 13.2h7.2"></path></svg>
+</span>
+<span><strong>Járműlista</strong><small>A frakció összes járműve</small></span>
+</a>
+<a class="drawer-tab" data-nav-page="rules" href="szabalyzat.html">
+<span class="drawer-tab__icon">
+<svg aria-hidden="true" viewbox="0 0 24 24"><path d="M6 3.5h12a1 1 0 0 1 1 1v15.5l-3-1.7-3 1.7-3-1.7-3 1.7V4.5a1 1 0 0 1 1-1Z"></path><path d="M9 8h6M9 11.5h6M9 15h4"></path></svg>
+</span>
+<span><strong>Szabályzat</strong><small>Frakció és rendvédelmi szabályok</small></span>
+</a>
+<a class="drawer-tab" data-nav-page="subdivisions" href="alosztaly.html">
+<span class="drawer-tab__icon">
+<svg aria-hidden="true" viewbox="0 0 24 24"><path d="M8 6.4a4 4 0 0 1 8 0v.9"></path><path d="M5.5 20.5v-2.2c0-2.25 2.65-4.05 6.5-4.05s6.5 1.8 6.5 4.05v2.2"></path><path d="M8.2 10.4a4.05 4.05 0 0 0 7.6 0"></path><path d="M4 9.7h16"></path></svg>
+</span>
+<span><strong>Alosztályok</strong><small>FTO, SEB és MEDIC + tagok</small></span>
+</a>
+<a class="drawer-tab" data-nav-page="penal" href="penal.html">
+<span class="drawer-tab__icon">
+<svg aria-hidden="true" viewbox="0 0 24 24"><path d="M6 3.5h12a1 1 0 0 1 1 1v15a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1v-15a1 1 0 0 1 1-1Z"></path><path d="M8 8h8M8 12h2M12 12h4M8 16h2M12 16h4"></path></svg>
+</span>
+<span><strong>Penal Code Calculator</strong><small></small></span>
+</a>
+<a class="drawer-tab" data-nav-page="important" href="fontos.html">
+<span class="drawer-tab__icon">
+<svg aria-hidden="true" viewbox="0 0 24 24"><path d="M12 3.2 14.7 8l5.3 1-3.7 4 .7 5.4-5-2.3-5 2.3.7-5.4-3.7-4 5.3-1z"></path></svg>
+</span>
+<span><strong>Fontos dolgok</strong><small>Kézikönyvek, dokumentumok és linkek</small></span>
+</a>
+</nav>
+<div class="drawer-note">
+<strong>FONTOS:</strong> még mindig szólj ha bármi hiba van az oldallal, és ha van ötleted hozzá!
+  </div>
+</aside>
+
+
+<main class="mdc-shell subpage-shell" id="home">
+<section class="subpage-hero panel reveal" style="--delay: 0ms">
+<div>
+<p class="eyebrow"> </p>
+<h1>Fontos dolgok</h1>
+<p>Itt mindent megtalálsz ami kell neked.. Linkek stb.</p>
+</div>
+<a class="ghost-btn subpage-back" href="index.html">
+<svg viewbox="0 0 24 24"><path d="M19 12H5M11 5l-7 7 7 7"></path></svg>
+<span>Vissza a főoldalra</span>
+</a>
+</section>
+<section aria-label="Fontos dolgok" class="database-board panel reveal" style="--delay: 120ms">
+<div class="database-board__head">
+<div>
+<p class="eyebrow">MDC aloldal</p>
+<h2>Fontos dolgok</h2>
+</div>
+<p></p>
+</div>
+<div class="drawer-content drawer-content--main drawer-content--page">
+<section aria-labelledby="drawerImportantTitle" class="drawer-panel active page-panel" id="drawerImportant">
+<div class="drawer-panel-head">
+<div>
+<p class="eyebrow">Important Board</p>
+<h3 id="drawerImportantTitle">Fontos dolgok</h3>
+</div>
+<span class="drawer-chip">Link tár</span>
+</div>
+<div class="important-layout">
+<div class="important-image-frame" id="importantImageFrame" title="Ide jöhet a 6000×6000px-es képed">
+<img alt="SASD fontos dolgok" id="importantBoardImage" src="assets/fontos-dolgok-6000.png"/>
+<!-- Ide rakd majd be a saját 6000×6000px-es képedet ezen a néven: assets/fontos-dolgok-6000.png -->
+<div class="important-image-placeholder">
+<span>6000×6000</span>
+<strong>Fontos dolgok kép helye</strong>
+<small>assets/fontos-dolgok-6000.png</small>
+</div>
+</div>
+<div aria-label="Fontos elérések" class="important-links">
+<a class="important-link-card" href="https://docs.google.com/document/d/1rqbvekplYWrCCYnZlCUEA6_bv2K3I6AiaWLLQcmJeog/edit?usp=sharing" rel="noopener noreferrer" target="_blank">
+<span aria-hidden="true" class="important-link-icon important-link-icon--doc">
+<svg viewbox="0 0 24 24"><path d="M7 3.5h6.8L18 7.7v12.8H7z"></path><path d="M13.5 3.5V8H18"></path><path d="M9.5 12h5M9.5 15h5M9.5 18h3.2"></path></svg>
+</span>
+<span><strong>FTO kézikönyv</strong><small>Google Dokumentum megnyitása</small></span>
+<svg aria-hidden="true" viewbox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"></path></svg>
+</a>
+
+<a class="important-link-card" href="https://docs.google.com/document/d/1j-5oNhu6gzEkxX4qu9mIRdAESh3DnbKqM3Gr5NBNDlU/edit?usp=sharing" rel="noopener noreferrer" target="_blank">
+<span aria-hidden="true" class="important-link-icon important-link-icon--academy">
+<svg viewbox="0 0 24 24"><path d="M3.5 9.2 12 5l8.5 4.2-8.5 4.2z"></path><path d="M6.8 11v4.2c1.45 1.55 3.15 2.25 5.2 2.25s3.75-.7 5.2-2.25V11"></path><path d="M20.5 9.2v5.7"></path></svg>
+</span>
+<span><strong>Academy kézikönyv</strong><small>Google Dokumentum megnyitása</small></span>
+<svg aria-hidden="true" viewbox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"></path></svg>
+</a>
+<a class="important-link-card" href="https://docs.google.com/spreadsheets/d/1c6sgQNgr2bNTEmOriAgv3DjC7Dxoz-D5fXTHgpQuG_s/edit?usp=sharing" rel="noopener noreferrer" target="_blank">
+<span aria-hidden="true" class="important-link-icon important-link-icon--sheet">
+<svg viewbox="0 0 24 24"><path d="M7 3.5h6.8L18 7.7v12.8H7z"></path><path d="M13.5 3.5V8H18"></path><path d="M9.3 11.2h6.4M9.3 14.2h6.4M9.3 17.2h6.4M12.5 11.2v6"></path></svg>
+</span>
+<span><strong>Penal Code</strong><small>Google Táblázat megnyitása</small></span>
+<svg aria-hidden="true" viewbox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"></path></svg>
+</a>
+<a class="important-link-card" href="https://docs.google.com/spreadsheets/d/1HT84JiehcnLYpoE8b2uCgmvLow28QEMDFxaOgzHEN5Q/edit?usp=sharing" rel="noopener noreferrer" target="_blank">
+<span aria-hidden="true" class="important-link-icon important-link-icon--weapon">
+<svg viewbox="0 0 24 24"><path d="M12 3.5 18.5 6v5.2c0 4.35-2.6 7.2-6.5 9.3-3.9-2.1-6.5-4.95-6.5-9.3V6z"></path><path d="M12 7.5v8M8.7 11.5h6.6"></path></svg>
+</span>
+<span><strong>Fegyverbejelentés doksi</strong><small>Google Táblázat megnyitása</small></span>
+<svg aria-hidden="true" viewbox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"></path></svg>
+</a>
+</div>
+</div>
+</section>
+</div>
+</section>
+</main>
+<div aria-hidden="true" class="modal-backdrop" id="bugModal">
+<div aria-labelledby="bugModalTitle" aria-modal="true" class="modal panel" role="dialog">
+<button aria-label="Hibajelentés bezárása" class="modal-close" id="closeBugModal" type="button">×</button>
+<p class="eyebrow">Kapcsolat</p>
+<h2 id="bugModalTitle">Hibajelentés</h2>
+<p>Ha valami nem működik az oldalon, kérlek keresss fel az alábbi elérhetőségeken.</p>
+<div class="contact-list">
+<a href="https://discord.com/users/930489388545241138" rel="noopener noreferrer" target="_blank">
+<span class="contact-icon">
+<svg viewbox="0 0 24 24"><path d="M7.5 8.5c1.8-1 7.2-1 9 0"></path><path d="M8 16c3 1.4 5 1.4 8 0"></path><path d="M9 13h.01M15 13h.01"></path><path d="M7 4.7c3.5-1.2 6.5-1.2 10 0 2.1 3.2 2.7 7.5 2 12.5-2 1.5-3.4 2.1-5.2 2.5l-.8-1.5c-1 .2-2 .2-3 0l-.8 1.5c-1.8-.4-3.2-1-5.2-2.5-.7-5 .1-9.3 3-12.5Z"></path></svg>
+</span>
+<span><strong>Discord fiók</strong><small>gergov__</small></span>
+</a>
+<a href="https://forum.westmta.com/members/riczu.538/" rel="noopener noreferrer" target="_blank">
+<span class="contact-icon">
+<svg viewbox="0 0 24 24"><path d="M4 5h16v11H7l-3 3z"></path><path d="M8 9h8M8 12h5"></path></svg>
+</span>
+<span><strong>Fórum profil</strong><small> K A T T !</small></span>
+</a>
+</div>
+</div>
+</div>
+<div aria-live="polite" class="toast" id="toast" role="status"></div>
+<script src="script.js"></script>
+</html>
